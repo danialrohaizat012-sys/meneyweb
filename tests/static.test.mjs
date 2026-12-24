@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 const home=readFileSync('index.html','utf8');
 const admin=readFileSync('catalogue-admin.html','utf8');
 const rules=readFileSync('firestore-public-catalogue.rules.snippet','utf8');
-test('Public catalogue reads only published records',()=>assert.match(home,/where\("published","==",true\)/));
+test('Contact page does not load inventory',()=>assert.doesNotMatch(home,/firestore|publicCatalogue|firebasejs/i));
 test('Public website never reads internal products',()=>assert.doesNotMatch(home,/collection\(db,\s*["']products["']/));
 test('Publisher validates owner role',()=>assert.match(admin,/p\.data\(\)\.role\s*!==\s*"owner"/));
 test('Publisher writes separate public collection',()=>assert.match(admin,/setDoc\(doc\(db,"publicCatalogue",selected\),data\)/));
@@ -13,7 +13,7 @@ test('Rules only allow owner writes',()=>assert.match(rules,/allow create, updat
 test('Rules require published for anonymous reads',()=>assert.match(rules,/resource\.data\.published == true/));
 test('Rules allowlist public fields',()=>assert.match(rules,/keys\(\)\.hasOnly/));
 test('WhatsApp uses official number',()=>{assert.match(home,/601175956474/);assert.doesNotMatch(home,/60199400004/)});
-test('Website escapes product content',()=>assert.match(home,/function esc\(/));
+test('Store directions and photo',()=>{assert.ok(home.includes('maps/place/Meney+Gaming/data=!4m2!3m1!1s0x0:0x42456f1658239a67'));assert.ok(home.includes('waze.com/ul?ll=6.0586826,102.2804672&amp;navigate=yes'));assert.match(home,/meney-pasir-tumboh\.webp/);assert.equal(readFileSync('meney-pasir-tumboh.webp').toString('ascii',8,12),'WEBP')});
 
 test('Owner reconciliation updates only public price and availability',()=>{assert.match(admin,/async function syncPublished\(/);assert.match(admin,/updateDoc\(doc\(db,"publicCatalogue",x\.id\),\{price,available,updatedAt:serverTimestamp\(\)\}\)/);assert.doesNotMatch(admin,/updateDoc\(doc\(db,"products"/)});
 test('Reconciliation requires explicit confirmation',()=>assert.match(admin,/if\(!confirm\("Sync "/));

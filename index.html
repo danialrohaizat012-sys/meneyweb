@@ -13,286 +13,86 @@
 <meta property="og:url" content="https://meney.my/">
 <meta property="og:title" content="Meney Gaming Kota Bharu">
 <meta property="og:description" content="Kito loni ado Meney. Console, game, aksesori, trade-in dan repair di Kota Bharu.">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101711'/%3E%3Crect x='6' y='6' width='52' height='52' fill='%23a7ff1b'/%3E%3Ctext x='32' y='49' font-family='Arial Black,Arial,sans-serif' font-size='42' font-weight='900' text-anchor='middle' fill='%23101711'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;900&display=swap" rel="stylesheet">
+
+
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Store","name":"Meney Gaming","slogan":"Kito Loni Ado Meney","url":"https://meney.my/","telephone":"+601175956474","address":{"@type":"PostalAddress","addressLocality":"Kota Bharu","addressRegion":"Kelantan","addressCountry":"MY"},"areaServed":"Kota Bharu","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"21:00"}]}
 </script>
+<meta property="og:image" content="https://meney.my/meney-pasir-tumboh.webp">
 <style>
-:root{--lime:#a7ff1b;--ink:#101711;--paper:#f4f2ea;--muted:#5d6259;--rule:#101711;--soft:#e4e1d5;--d:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
 *{box-sizing:border-box}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 6px var(--lime)}
-.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--lime);color:var(--ink);padding:10px 14px;font-weight:800}
-.skip:focus{top:12px}
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.wrap{max-width:1180px;margin:auto;padding:0 20px}
-
-/* top strip */
-.strip{background:var(--ink);color:#e9eadf;font-size:13px}
-.strip .wrap{display:flex;justify-content:space-between;gap:12px;min-height:36px;align-items:center}
-.strip a{text-decoration:none;font-weight:700;color:var(--lime)}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#8a8f86;margin-right:7px;vertical-align:1px}
-.is-open .dot{background:var(--lime)}
-
-/* header */
-header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--ink)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--d);font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase;line-height:1}
-.logo b{display:inline-grid;place-items:center;width:36px;height:36px;background:var(--lime);border:2px solid var(--ink)}
-.logo small{font-size:14px;letter-spacing:2px;color:var(--muted);font-weight:700;margin-left:2px}
-.links{display:flex;gap:26px;font-weight:700;font-size:15px}
-.links a{text-decoration:none}
-.links a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
-
-.btn{display:inline-flex;align-items:center;gap:8px;justify-content:center;text-decoration:none;font-weight:800;border:2px solid var(--ink);padding:12px 18px;background:var(--lime);line-height:1.2}
-.btn:hover{background:var(--ink);color:var(--lime)}
-.btn.ghost{background:transparent}
-.btn.ghost:hover{background:var(--ink);color:var(--paper)}
-
-/* hero */
-.hero{border-bottom:2px solid var(--ink)}
-.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:0}
-.hero-copy{padding:64px 48px 56px 0;border-right:2px solid var(--ink)}
-h1{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(64px,10vw,148px);line-height:.86;letter-spacing:-1px;margin:0 0 26px}
-h1 mark{display:inline-block;background:var(--lime);color:var(--ink);padding:.04em .08em 0;margin-top:.06em}
-.lead{font-size:19px;max-width:520px;margin:0 0 28px;color:#2c3029}
-.cta{display:flex;gap:10px;flex-wrap:wrap}
-
-.board{display:flex;flex-direction:column}
-.board h2{font-family:var(--d);font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;margin:0;padding:18px 28px;border-bottom:2px solid var(--ink);color:var(--muted)}
-.svc{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 18px;padding:20px 28px;border-bottom:1px solid var(--ink);text-decoration:none;flex:1}
-.svc:last-child{border-bottom:0}
-.svc strong{font-family:var(--d);font-weight:900;font-size:40px;text-transform:uppercase;line-height:1}
-.svc span{grid-column:1;color:var(--muted);font-size:15px}
-.svc em{grid-row:1/3;grid-column:2;font-style:normal;font-weight:800;font-size:14px;white-space:nowrap}
-.svc:hover{background:var(--ink);color:var(--paper)}
-.svc:hover span{color:#c9cbc0}
-.svc:hover em{color:var(--lime)}
-
-/* catalogue */
-.cat{padding:64px 0 72px}
-.cat-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
-h2.title{font-family:var(--d);font-weight:900;text-transform:uppercase;font-size:clamp(44px,6vw,72px);line-height:.9;margin:0}
-.cat-head p{margin:8px 0 0;color:var(--muted);max-width:460px}
-.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
-.search{flex:1;min-width:240px;padding:12px 14px;border:2px solid var(--ink);background:#fff;border-radius:0}
-.sort{padding:12px;border:2px solid var(--ink);background:#fff;border-radius:0}
-.chips{display:flex;gap:6px;margin:14px 0 10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;border:2px solid var(--ink);background:transparent;padding:6px 12px;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--lime)}
-.status{font-size:14px;color:var(--muted);margin:6px 0 18px;display:flex;gap:12px;flex-wrap:wrap}
-.status button{background:none;border:0;padding:0;font-weight:800;text-decoration:underline;color:var(--ink)}
-
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-left:2px solid var(--ink)}
-.item{display:flex;flex-direction:column;background:#fff;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);min-width:0}
-.ph{aspect-ratio:1/1;background:#fff;display:grid;place-items:center;overflow:hidden;border-bottom:1px solid var(--soft);position:relative}
-.ph img{width:100%;height:100%;object-fit:contain;padding:10px}
-.ph .noimg{font-family:var(--d);font-weight:900;font-size:clamp(26px,3vw,40px);text-transform:uppercase;color:#cfccbf;text-align:center;line-height:.95;padding:12px;word-break:break-word}
-.cond{position:absolute;top:10px;left:10px;font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;border:1.5px solid var(--ink);padding:2px 7px;background:#fff}
-.cond.new{background:var(--lime)}
-.info{padding:14px 14px 0;display:flex;flex-direction:column;flex:1}
-.meta{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
-.item h3{font-size:16px;line-height:1.3;margin:5px 0 12px;font-weight:700}
-.price{font-family:var(--d);font-weight:900;font-size:34px;line-height:1;margin-top:auto;padding-bottom:14px}
-.price small{font-size:.55em;margin-right:3px}
-.price.ask{font-size:24px;color:var(--muted)}
-.ask-btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:14px;padding:11px 8px;border-top:2px solid var(--ink);background:var(--paper)}
-.ask-btn:hover{background:var(--lime)}
-.item.ghost .ph{background:#ecebe4}
-.item.ghost .info i{display:block;height:12px;background:#ecebe4;margin:4px 0 10px}
-.empty{grid-column:1/-1;padding:44px 24px;background:#fff;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink)}
-.empty p{margin:0 0 16px;max-width:520px}
-.more{display:flex;justify-content:center;margin-top:24px}
-.note{font-size:14px;color:var(--muted);margin:18px 0 0}
-
-/* visit */
-.visit{background:var(--ink);color:var(--paper);padding:64px 0}
-.visit .title{color:var(--paper)}
-.visit .title mark{display:inline-block;background:var(--lime);color:var(--ink);padding:.04em .08em 0}
-.visit-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end}
-.facts{margin:0;display:grid;grid-template-columns:auto 1fr;border-top:1px solid #3a4038}
-.facts dt,.facts dd{padding:14px 0;border-bottom:1px solid #3a4038;margin:0}
-.facts dt{color:#9da197;font-size:14px;padding-right:28px}
-.facts dd{font-weight:700}
-.facts a{color:var(--lime)}
-.visit p{color:#c9cbc0;margin:18px 0 0;max-width:460px}
-.visit .btn{margin-top:24px;color:var(--ink)}
-.visit .btn:hover{background:var(--paper);color:var(--ink)}
-
-footer{padding:22px 0 90px;font-size:14px;color:var(--muted);border-top:2px solid var(--ink)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-.wa-bar{display:none}
-
-@media(max-width:960px){
-  .hero .wrap{grid-template-columns:1fr}
-  .hero-copy{border-right:0;border-bottom:2px solid var(--ink);padding:44px 0 40px}
-  .board{margin:0 -20px}
-  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .visit-grid{grid-template-columns:1fr;gap:28px}
+:root{--ink:#101711;--green:#a7ff1b;--paper:#f5f3ea}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Arial,sans-serif}
+header,footer{background:var(--ink);color:var(--paper)}
+.wrap{width:min(1120px,90%);margin:auto}
+.row,a{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header .row{height:72px}
+.logo,h1,h2{font-family:'Big Shoulders',Impact,CompactFallback,'Arial Narrow',sans-serif;font-weight:900;text-transform:uppercase}
+.logo{display:flex;align-items:center;gap:9px;font-size:25px;letter-spacing:-.01em}
+.logo svg{color:var(--green);width:34px;height:34px}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.location,figcaption,footer{font:bold 13px/1.4 monospace;text-transform:uppercase}
+.location{display:flex;align-items:center;gap:6px}
+.location svg{width:17px;color:var(--green)}
+main.wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;padding:44px 0;align-items:center}
+h1{font-size:clamp(70px,8.8vw,114px);letter-spacing:-.018em;line-height:.98;margin:0 0 22px}
+h1 span{display:block;width:max-content;transform-origin:left}
+mark{background:var(--green);color:inherit;padding:0 .055em}
+p{margin:0 0 18px}
+a{color:inherit;text-decoration:none}
+.review{justify-content:start;width:fit-content;font-size:14px;margin:0 0 22px}
+.stars{color:#517100;letter-spacing:1px;font-size:18px}
+.review u{text-underline-offset:3px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions a{font-size:17px;font-weight:700;min-height:62px;border:2px solid var(--ink);padding:12px 16px;border-radius:10px;transition:transform .16s,box-shadow .16s}
+.actions a:hover{transform:translateY(-2px);box-shadow:0 3px var(--ink)}
+a:focus-visible{outline:3px solid #2070ce;outline-offset:3px}
+.actions .wa{grid-column:1/-1;background:var(--green);font-size:21px;min-height:74px}
+.actions span{margin-right:auto}
+.wa small{font-size:16px;white-space:nowrap}
+.arr{width:18px}
+.info{display:flex;align-items:center;gap:9px;margin:24px 0 0;font-size:15px}
+figure{margin:0;border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--ink)}
+img{width:100%;height:clamp(450px,41vw,545px);display:block;object-fit:cover;object-position:50% 57%}
+figcaption{padding:13px 16px;color:white}
+figcaption b{color:var(--green)}
+footer{padding:20px 0}
+@media(max-width:800px){
+header .row{height:56px}.logo{font-size:20px}.logo svg{width:26px}.location,figcaption,footer{font-size:11px}
+main.wrap{display:block;max-width:530px;padding:24px 0}
+h1{font-size:min(16vw,88px);margin-bottom:14px}
+p{font-size:15px;margin-bottom:10px}.review{margin-bottom:14px}
+.actions{gap:8px}.actions a{min-height:54px;padding:10px;font-size:15px;gap:6px}
+.actions .wa{font-size:18px;min-height:62px}.wa small{font-size:14px}
+.info{font-size:14px;margin:16px 0 20px}img{height:auto;aspect-ratio:1.25}
 }
-@media(max-width:640px){
-  .strip .hours{display:none}
-  .links{display:none}
-  .logo{font-size:26px}
-  .lead{font-size:17px}
-  .svc{padding:16px 20px}
-  .svc strong{font-size:32px}
-  .board h2{padding:14px 20px}
-  .cat{padding:44px 0 56px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .info{padding:10px 10px 0}
-  .item h3{font-size:14px}
-  .price{font-size:26px;padding-bottom:10px}
-  .price.ask{font-size:19px}
-  .ask-btn{font-size:13px;padding:10px 4px}
-  .search{flex-basis:100%}
-  .sort{flex:1}
-  .visit{padding:48px 0}
-  .wa-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--lime);border-top:2px solid var(--ink);justify-content:center;align-items:center;gap:8px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));font-weight:800;text-decoration:none}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-</head>
+@media(max-width:370px){.actions a{font-size:14px;padding:8px}.actions .arr{display:none}.info{font-size:12px}.location svg{display:none}}
+@media(max-height:500px) and (orientation:landscape){header .row{height:42px}main.wrap{display:block;padding:12px 0}h1{font-size:32px;margin-bottom:8px}h1 span{display:inline}section>p:first-of-type{display:none}.review{margin-bottom:5px}.actions a,.actions .wa{min-height:44px;padding:7px}}
+@font-face{font-family:CompactFallback;src:local(Arial);size-adjust:78%}
+</style></head>
 <body>
-<a class="skip" href="#katalog">Langkau ke katalog</a>
-
-<div class="strip" id="open"><div class="wrap"><span><span class="dot" aria-hidden="true"></span><span id="open-text">Setiap hari, 12 tengah hari hingga 9 malam</span></span><span class="hours">Kota Bharu, Kelantan</span><a href="https://wa.me/601175956474" target="_blank" rel="noopener">011-7595 6474</a></div></div>
-
-<header><div class="wrap nav">
-<a class="logo" href="/" aria-label="Meney Gaming, laman utama"><b aria-hidden="true">M</b>Meney<small>Gaming</small></a>
-<nav class="links" aria-label="Utama"><a href="#katalog">Katalog</a><a href="#servis">Servis</a><a href="#datang">Datang kedai</a></nav>
-</div></header>
-
-<main>
-<section class="hero"><div class="wrap">
-  <div class="hero-copy">
-    <h1>Kito loni<br>ado <mark>Meney.</mark></h1>
-    <p class="lead">Kedai game dan console di Kota Bharu. Beli, jual, trade-in dan repair, semua di satu kaunter.</p>
-    <div class="cta"><a class="btn" href="#katalog">Tengok katalog</a><a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/601175956474?text=Salam%20Meney%2C%20saya%20nak%20tanya%20stok.">WhatsApp kami</a></div>
-  </div>
-  <div class="board" id="servis">
-    <h2>Apa kami buat</h2>
-    <a class="svc" href="#katalog"><strong>Beli</strong><span>Console, game dan aksesori. Baru dan terpakai.</span><em>Katalog ↓</em></a>
-    <a class="svc" target="_blank" rel="noopener" href="https://wa.me/601175956474?text=Salam%20Meney%2C%20saya%20nak%20jual%20barang.%20Barang%3A%20"><strong>Jual</strong><span>Ada barang gaming nak dilepaskan? Hantar gambar.</span><em>WhatsApp ↗</em></a>
-    <a class="svc" target="_blank" rel="noopener" href="https://wa.me/601175956474?text=Salam%20Meney%2C%20saya%20nak%20tanya%20trade-in.%20Barang%3A%20"><strong>Trade-in</strong><span>Tukar console atau game lama, tambah baki.</span><em>WhatsApp ↗</em></a>
-    <a class="svc" target="_blank" rel="noopener" href="https://wa.me/601175956474?text=Salam%20Meney%2C%20saya%20nak%20tanya%20repair.%20Model%20%26%20masalah%3A%20"><strong>Repair</strong><span>Console dan controller. Semak dulu, baru sebut harga.</span><em>WhatsApp ↗</em></a>
-  </div>
-</div></section>
-
-<section class="cat" id="katalog"><div class="wrap">
-  <div class="cat-head">
-    <div><h2 class="title">Katalog</h2><p>Barang yang ada di kedai sekarang. Stok bergerak laju, jadi WhatsApp dulu sebelum datang.</p></div>
-  </div>
-  <div class="tools">
-    <label class="sr-only" for="search">Cari produk</label><input id="search" class="search" type="search" placeholder="Cari: PS5, Switch, FC 26…" autocomplete="off">
-    <label class="sr-only" for="sort">Susun ikut</label><select id="sort" class="sort"><option value="">Susunan asal</option><option value="price-asc">Harga rendah dulu</option><option value="price-desc">Harga tinggi dulu</option><option value="name">Nama A–Z</option></select>
-  </div>
-  <div id="chips" class="chips" role="group" aria-label="Kategori"></div>
-  <div id="status" class="status" role="status" aria-live="polite">Memuatkan katalog…</div>
-  <div id="products" class="grid" aria-busy="true"></div>
-  <div class="more"><button id="more" class="btn ghost" type="button" hidden>Lihat lagi</button></div>
-  <p class="note">Harga dan stok di sini untuk rujukan. Harga akhir disahkan di kaunter atau WhatsApp.</p>
-</div></section>
-
-<section class="visit" id="datang"><div class="wrap visit-grid">
-  <div>
-    <h2 class="title">Jom <mark>walk-in.</mark></h2>
-    <p>Lokasi kedai kami kongsi melalui WhatsApp. Mesej dulu, kami boleh simpan barang untuk anda tengok.</p>
-    <a class="btn" href="https://wa.me/601175956474?text=Salam%20Meney%2C%20boleh%20kongsi%20lokasi%20kedai%3F" target="_blank" rel="noopener">Minta lokasi di WhatsApp</a>
-  </div>
-  <dl class="facts">
-    <dt>Waktu</dt><dd>Setiap hari, 12:00 – 21:00</dd>
-    <dt>Kawasan</dt><dd>Kota Bharu, Kelantan</dd>
-    <dt>WhatsApp</dt><dd><a href="https://wa.me/601175956474" target="_blank" rel="noopener">011-7595 6474</a></dd>
-  </dl>
-</div></section>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</defs></svg>
+<header><div class="wrap row"><div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" stroke="none" d="M1 4h7l8 9 8-9h7v24h-7V14l-8 9-8-9v14H1Z"/></svg>Meney Gaming</div><div class="location"><svg aria-hidden="true"><use href="#pin"/></svg>Pasir Tumboh</div></div></header>
+<main class="wrap"><section>
+<h1><span>Kito loni</span> <span>ado <mark>Meney.</mark></span></h1>
+<p>Beli, jual, trade-in dan repair konsol di Kota Bharu.</p>
+<a class="review" href="https://share.google/pwi38mj97G0dqrqP3"><span class="stars" aria-hidden="true">★★★★★</span><strong>5.0</strong><u>105 ulasan Google</u> ↗</a>
+<nav class="actions" aria-label="Hubungi dan cari kedai">
+<a class="wa" href="https://wa.me/601175956474"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.3-4.5a9.5 9.5 0 1 1 3.3 3.4Z"/><path stroke="none" fill="currentColor" d="M8 6.7q-2 1.6-.3 4.7 2.2 4 6.7 5.4 2.8.6 3.1-2.4l-3-1.5-1.4 1.3q-2.1-1-3.1-3.1l1-1.4-1.3-3Z"/></svg><span>WhatsApp</span><small>011-7595 6474</small><svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="https://www.google.com/maps/place/Meney+Gaming/data=!4m2!3m1!1s0x0:0x42456f1658239a67"><svg aria-hidden="true"><use href="#pin"/></svg><span>Google Maps</span><svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="https://waze.com/ul?ll=6.0586826,102.2804672&amp;navigate=yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7 18-3-8-8-3Z"/></svg><span>Waze</span><svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
+</nav>
+<p class="info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Setiap hari · 12 tengah hari – 9 malam</p>
+</section>
+<figure><img src="meney-pasir-tumboh.webp" width="840" height="1121" alt="Pintu masuk Meney Gaming dengan papan tanda hitam dan hijau di bawah awning merah"><figcaption class="row"><b>Meney Gaming</b> Pasir Tumboh, Kota Bharu</figcaption></figure>
 </main>
-
-<footer><div class="wrap"><span>© <span id="year"></span> Meney Gaming, Kota Bharu</span><span>Kito Loni Ado Meney.</span></div></footer>
-<a class="wa-bar" href="https://wa.me/601175956474?text=Salam%20Meney%2C%20saya%20nak%20tanya." target="_blank" rel="noopener">WhatsApp Meney · 011-7595 6474</a>
-
-<script>
-(function(){var el=document.getElementById("open"),tx=document.getElementById("open-text");var n=new Date(),m=new Date(n.getTime()+(n.getTimezoneOffset()+480)*60000),h=m.getHours()+m.getMinutes()/60,o=h>=12&&h<21;el.classList.toggle("is-open",o);tx.textContent=o?"Buka sekarang, tutup 9 malam":(h<12?"Tutup, buka 12 tengah hari ini":"Dah tutup, buka esok 12 tengah hari");})();
-</script>
-<script type="module">
-import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
-import {getFirestore,collection,query,where,limit,startAfter,getDocs} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
-const app=initializeApp({apiKey:"AIzaSyD9PmyvzlzIQqygQYz1i6eqS0gwJ-tKG6g",authDomain:"meney-daily-mission.firebaseapp.com",projectId:"meney-daily-mission",appId:"1:1035705938755:web:a9ec6c7ea9c9b91f4a35f6"});
-const db=getFirestore(app);
-const WA="601175956474",PAGE=100;
-const $=id=>document.getElementById(id);
-const products=$("products"),status=$("status"),search=$("search"),sort=$("sort"),chips=$("chips"),more=$("more");
-let items=[],lastDoc=null,cat="";
-$("year").textContent=new Date().getFullYear();
-products.innerHTML=Array.from({length:4},()=>'<div class="item ghost" aria-hidden="true"><div class="ph"></div><div class="info"><i style="width:40%"></i><i></i><i style="width:60%"></i></div></div>').join("");
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function validImg(s){try{const u=new URL(s);return u.protocol==="https:"?u.href:null}catch{return null}}
-function hasPrice(x){return x.price!==null&&x.price!==""&&Number.isFinite(Number(x.price))}
-function money(n){return Number(n).toLocaleString("en-MY",{minimumFractionDigits:0,maximumFractionDigits:2})}
-const COND={new:"Baru",used:"Terpakai",refurbished:"Refurb",preowned:"Terpakai","pre-owned":"Terpakai"};
-const condLabel=c=>COND[String(c||"").toLowerCase()]||c||"";
-const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
-function card(x){
-  const img=validImg(x.imageUrl),c=condLabel(x.condition);
-  const msg="Salam Meney, "+x.name+(hasPrice(x)?" (RM"+money(x.price)+")":"")+" masih ada? [ref: "+x.id+"]";
-  const meta=[x.brand,x.category].filter(Boolean).map(esc).join(" · ");
-  const ph=img?'<img loading="lazy" decoding="async" src="'+esc(img)+'" alt="'+esc(x.name)+'" data-fallback="'+esc(x.category||"Meney")+'">':'<div class="noimg" aria-hidden="true">'+esc(x.category||"Meney")+'</div>';
-  return '<article class="item"><div class="ph">'+ph+(c?'<span class="cond'+(c==="Baru"?" new":"")+'">'+esc(c)+'</span>':'')+'</div><div class="info">'+(meta?'<div class="meta">'+meta+'</div>':'')+'<h3>'+esc(x.name)+'</h3>'+(hasPrice(x)?'<div class="price"><small>RM</small>'+money(x.price)+'</div>':'<div class="price ask">Tanya harga</div>')+'</div><a class="ask-btn" target="_blank" rel="noopener" href="'+esc(waLink(msg))+'">Tanya stok ↗</a></article>';
-}
-function render(){
-  const term=search.value.trim().toLowerCase();
-  let v=items.filter(x=>(!cat||x.category===cat)&&(!term||[x.name,x.brand,x.category,x.condition].join(" ").toLowerCase().includes(term)));
-  const s=sort.value,p=x=>hasPrice(x)?Number(x.price):Infinity;
-  if(s==="price-asc")v=[...v].sort((a,b)=>p(a)-p(b));
-  else if(s==="price-desc")v=[...v].sort((a,b)=>(hasPrice(b)?Number(b.price):-1)-(hasPrice(a)?Number(a.price):-1));
-  else if(s==="name")v=[...v].sort((a,b)=>String(a.name).localeCompare(String(b.name),"ms"));
-  products.setAttribute("aria-busy","false");
-  chips.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.cat===cat)));
-  const f=term||cat;
-  status.innerHTML=esc(v.length+" barang")+(f?' <button type="button" id="clear">Reset carian</button>':"");
-  if(f)$("clear").onclick=()=>{search.value="";cat="";render();search.focus()};
-  if(!v.length){
-    const q=search.value.trim();
-    products.innerHTML='<div class="empty"><p>'+(q?'Tiada “'+esc(q)+'” dalam katalog online. Tak semua stok kedai disenaraikan di sini, jadi tanya terus.':'Tiada barang dalam kategori ini buat masa sekarang.')+'</p><a class="btn" target="_blank" rel="noopener" href="'+esc(waLink(q?"Salam Meney, ada stok "+q+"?":"Salam Meney, saya nak tanya stok."))+'">Tanya di WhatsApp ↗</a></div>';
-    return;
-  }
-  products.innerHTML=v.map(card).join("");
-}
-function buildChips(){
-  const cats=[...new Set(items.map(x=>x.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ms"));
-  if(!cats.includes(cat))cat="";
-  chips.innerHTML=cats.length>1?['<button type="button" class="chip" data-cat="">Semua</button>',...cats.map(c=>'<button type="button" class="chip" data-cat="'+esc(c)+'">'+esc(c)+'</button>')].join(""):"";
-}
-document.addEventListener("error",e=>{const im=e.target;if(im.tagName!=="IMG"||!im.dataset.fallback)return;const d=document.createElement("div");d.className="noimg";d.textContent=im.dataset.fallback;im.replaceWith(d)},true);
-chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.cat;render()});
-let t;search.addEventListener("input",()=>{clearTimeout(t);t=setTimeout(render,150)});
-sort.addEventListener("change",render);
-async function load(){
-  const parts=[collection(db,"publicCatalogue"),where("published","==",true)];
-  if(lastDoc)parts.push(startAfter(lastDoc));
-  parts.push(limit(PAGE));
-  const snap=await getDocs(query(...parts));
-  if(snap.docs.length)lastDoc=snap.docs[snap.docs.length-1];
-  const seen=new Set(items.map(x=>x.id));
-  items=items.concat(snap.docs.map(d=>({id:d.id,...d.data()})).filter(x=>!seen.has(x.id)&&x.published===true&&x.name&&x.available!==false));
-  more.hidden=snap.docs.length<PAGE;
-  buildChips();render();
-}
-more.addEventListener("click",async()=>{more.disabled=true;more.textContent="Memuatkan…";try{await load()}catch(e){console.error("Catalogue load failed",e)}more.disabled=false;more.textContent="Lihat lagi"});
-try{await load()}catch(e){console.error("Catalogue load failed",e);products.setAttribute("aria-busy","false");status.textContent="Katalog tak dapat dimuatkan.";products.innerHTML='<div class="empty"><p>Katalog online tak dapat dimuatkan sekarang. Stok kedai masih ada, tanya terus di WhatsApp.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/601175956474">WhatsApp 011-7595 6474 ↗</a></div>';}
-</script>
-</body>
-</html>
+<footer><div class="wrap row">© Meney Gaming <a href="tel:+601175956474">Telefon kedai ↗</a></div></footer>
+</body></html>
