@@ -74,6 +74,32 @@ p{font-size:15px;margin-bottom:10px}.review{margin-bottom:14px}
 @media(max-width:370px){.actions a{font-size:14px;padding:8px}.actions .arr{display:none}.info{font-size:12px}.location svg{display:none}}
 @media(max-height:500px) and (orientation:landscape){header .row{height:42px}main.wrap{display:block;padding:12px 0}h1{font-size:32px;margin-bottom:8px}h1 span{display:inline}section>p:first-of-type{display:none}.review{margin-bottom:5px}.actions a,.actions .wa{min-height:44px;padding:7px}}
 @font-face{font-family:CompactFallback;src:local(Arial);size-adjust:78%}
+
+.join{background:var(--ink);color:white;border-radius:10px;margin-top:10px;min-height:52px;padding:10px 16px;font-weight:bold}
+.join svg{color:var(--green)}.join span{margin-right:auto}.join:hover{color:var(--green)}
+#kroni{background:#17241c;color:var(--paper);padding:clamp(28px,5vw,68px) 0}
+.club{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center}
+.club h2{font-size:clamp(48px,6vw,82px);line-height:1;margin:18px 0 20px;letter-spacing:-.02em}
+.club h2 span{color:var(--green)}
+.club p{max-width:40ch}
+.club .tag{font:bold 13px monospace;letter-spacing:.1em;display:flex;align-items:center;gap:10px}
+.tag:before{content:'';width:34px;height:10px;background:repeating-linear-gradient(115deg,var(--green) 0 5px,transparent 5px 8px)}
+.club form{background:var(--paper);color:var(--ink);border-radius:14px;padding:clamp(18px,3vw,32px);display:grid;gap:16px;min-width:0}
+.club label,.club legend{font-weight:bold}.club legend{padding:0;margin-bottom:8px}
+.club input[type=text]{display:block;width:100%;padding:12px;border:1px solid #596258;border-radius:7px;margin-top:6px;font:400 16px Arial}
+.club fieldset{margin:0;padding:0;border:none;min-width:0}
+.club small{font-weight:400;color:#465447;font-size:14px}
+.choices{display:flex;flex-wrap:wrap;gap:7px}
+.choices label{display:flex;align-items:center;gap:6px;cursor:pointer;padding:9px;border:1px solid #98a196;border-radius:7px;font-size:14px;min-height:44px}
+.choices label:has(:checked){background:#dcffaa;border-color:#213517}
+.club input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#24421c}
+.club button{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--green);border:2px solid var(--ink);font:bold 17px Arial;color:inherit;min-height:54px;border-radius:10px;cursor:pointer}
+.club button:hover{box-shadow:0 3px var(--ink)}
+.club :focus-visible{outline:3px solid #2070ce;outline-offset:3px}
+.club form p{font-size:14px;margin:0;max-width:none}
+.club form a{display:inline;text-decoration:underline}
+footer{border-top:1px solid #384339}
+@media(max-width:800px){.club{display:block;max-width:530px}.club form{margin-top:20px}.club h2{font-size:min(13vw,68px)}.join{font-size:15px;min-height:48px;padding:10px}}
 </style></head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
@@ -90,9 +116,46 @@ p{font-size:15px;margin-bottom:10px}.review{margin-bottom:14px}
 <a href="https://www.google.com/maps/place/Meney+Gaming/data=!4m2!3m1!1s0x0:0x42456f1658239a67"><svg aria-hidden="true"><use href="#pin"/></svg><span>Google Maps</span><svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a href="https://waze.com/ul?ll=6.0586826,102.2804672&amp;navigate=yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7 18-3-8-8-3Z"/></svg><span>Waze</span><svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
 </nav>
+<a class="join" href="#kroni"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="8" cy="10" r="2"/><path d="M5 16q3-5 6 0m3-6h5m-5 4h3"/></svg><span>Jom jadi Kroni Meney</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
 <p class="info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Setiap hari · 12 tengah hari – 9 malam</p>
 </section>
 <figure><img src="meney-pasir-tumboh.webp" width="840" height="1121" alt="Pintu masuk Meney Gaming dengan papan tanda hitam dan hijau di bawah awning merah"><figcaption class="row"><b>Meney Gaming</b> Pasir Tumboh, Kota Bharu</figcaption></figure>
 </main>
+<section id="kroni" aria-labelledby="clubTitle" tabindex="-1">
+<div class="wrap club">
+<div>
+<div class="tag">KOMUNITI MENEY GAMING</div>
+<h2 id="clubTitle">Jom jadi<br><span>Kroni Meney.</span></h2>
+<p>Main solo atau ramai-ramai, semua dialu-alukan. Kenalkan diri dan beritahu kami apa yang kau main.</p>
+</div>
+<form id="kroniForm" action="https://wa.me/601175956474">
+<label>Nama panggilan<input type="text" id="nickname" autocomplete="nickname" maxlength="40" required pattern=".*\S.*" title="Masukkan nama panggilan kau" placeholder="Contoh, Afiq"></label>
+<fieldset><legend>Kau main apa? <small>(pilihan)</small></legend>
+<div class="choices">
+<label><input type="checkbox" value="PlayStation">PlayStation</label>
+<label><input type="checkbox" value="Nintendo">Nintendo</label>
+<label><input type="checkbox" value="Xbox">Xbox</label>
+<label><input type="checkbox" value="PC">PC</label>
+<label><input type="checkbox" value="Mobile">Mobile</label>
+<label><input type="checkbox" value="Lain-lain">Lain-lain</label>
+</div></fieldset>
+<p>Semak mesej dan tekan Hantar dalam WhatsApp. Meney Gaming akan guna maklumat ini dan nombor WhatsApp kau untuk urus permohonan keahlian.</p>
+<button type="submit">Teruskan ke WhatsApp <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></button>
+<small>Keahlian hanya aktif selepas pengesahan Meney Gaming.</small>
+<noscript><p><a href="https://wa.me/601175956474">Hubungi kami di WhatsApp</a> dan sertakan nama panggilan untuk memohon.</p></noscript>
+</form>
+</div>
+</section>
+<script>
+const clubForm = document.getElementById('kroniForm');
+clubForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const nickname = document.getElementById('nickname').value.trim();
+  const platforms = Array.from(clubForm.querySelectorAll('input:checked'), item => item.value);
+  const message = ['Salam Meney Gaming! Saya nak mohon jadi Kroni Meney.', 'Nama panggilan saya ' + nickname + '.'];
+  if (platforms.length) message.push('Saya main ' + platforms.join(', ') + '.');
+  window.location.assign(clubForm.action + '?text=' + encodeURIComponent(message.join('\n')));
+});
+</script>
 <footer><div class="wrap row">© Meney Gaming <a href="tel:+601175956474">Telefon kedai ↗</a></div></footer>
 </body></html>
